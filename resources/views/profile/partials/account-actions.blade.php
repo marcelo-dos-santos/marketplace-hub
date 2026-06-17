@@ -55,7 +55,7 @@
                             {{ __('Email verificado') }}
                         </h3>
                         <p class="mt-1 text-sm text-green-700">
-                            {{ __('Seu email foi verificado com sucesso em') }} {{ $user?->email_verified_at?->format('d/m/Y H:i') }}
+                            {{ __('Seu email foi verificado com sucesso em') }} {{ $user?->email_verified_at?->format('d/m/Y H:i') ?? __('Não verificado') }}
                         </p>
                     </div>
                 </div>
